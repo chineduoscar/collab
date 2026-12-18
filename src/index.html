@@ -1,11 +1,65 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collab | Learn and Grow</title>
     <link href="./output.css" rel="stylesheet" />
   </head>
-  <body>
-    <h1 class="text-3xl font-bold underline">Hello world!</h1>
+
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+      <nav
+        class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center"
+      >
+        <span class="text-emerald-500 font-bold text-2xl">Callab</span>
+
+        <div class="hidden md:flex items-center gap-8 text-gray-600">
+          <a href="./index.html" class="hover:text-emerald-500">Home</a>
+          <a href="./about" class="hover:text-emerald-500">About</a>
+          <a href="./contact" class="hover:text-emerald-500">Contact</a>
+        </div>
+
+        <a
+          href="#courses"
+          class="bg-emerald-500 text-white px-5 py-2.5 rounded-lg hover:bg-emerald-600 transition"
+        >
+          Get Started
+        </a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="max-w-6xl mx-auto px-6 py-28 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+          Welcome to <span class="text-emerald-500">Collab</span>.
+          <br />
+          Learn, Build and Grow.
+        </h1>
+
+        <p class="text-gray-500 text-lg max-w-2xl mx-auto mb-10 leading-8">
+          We provide quality tutoring to help students develop valuable skills,
+          improve their knowledge and achieve their goals.
+        </p>
+
+        <div class="flex justify-center gap-4 flex-wrap">
+          <a
+            href="./contact.html"
+            class="bg-emerald-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-emerald-600 transition"
+          >
+            Contact Us
+          </a>
+
+          <a
+            href="./about.html"
+            class="border border-gray-300 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
+          >
+            Learn More
+          </a>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
